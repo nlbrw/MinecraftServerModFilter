@@ -45,3 +45,5 @@ GitHub Actions workflow `.github/workflows/build-onefile.yml` builds one-file bi
 - macOS
 
 Artifacts are uploaded for each run.
+
+_Last CI trigger commit: 2026-08-07_
